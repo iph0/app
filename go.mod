@@ -4,7 +4,6 @@ go 1.19
 
 require (
 	github.com/iph0/conf/v2 v2.3.0
-	github.com/smira/go-statsd v1.3.3
 	go.uber.org/zap v1.27.0
 )
 
