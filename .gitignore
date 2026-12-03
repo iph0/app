@@ -1,0 +1,6 @@
+.DS_Store
+
+.idea/
+
+makefile
+tests/report/REPORT.md
